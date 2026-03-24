@@ -32,3 +32,37 @@ If the HR person asks, "Why did you choose this project?"
 Your winning answer: > "I’ve been following Skyhigh Security, and I know they are a leader in 'Data-First' security. I wanted to challenge myself by building a mini-version of their core technology to show that I understand the real-world risks their customers face every day."
 
 Would you like me to give you 3 "HR-style" interview questions they might ask about this project and how to answer them?
+
+Part 2: What You Built (The "How")
+A big company might have 10,000 of these folders. A human being cannot click on every folder every day to check if it's "Public" or "Private." It would take weeks.
+
+Your project (The Automated Auditor) does this:
+
+The Bridge (Boto3): Imagine Boto3 is a "Master Key." It allows your Python code to log into the company's AWS account and "talk" to all the folders at once.
+
+The Scan: Your script sends a message to AWS: "Hey, show me the settings for all 10,000 folders right now."
+
+The Filter: Your code looks at the list and says: "Okay, Folder 1 is Private... Folder 2 is Private... WAIT! Folder 3,452 is PUBLIC! Stop everything!"
+
+The Result: Instead of a human taking 100 hours to check them all, your Python script finds the "Open Door" in 5 seconds.
+
+What is "Shadow IT"? (The Layman's Version)
+In your project, you mentioned finding Shadow IT. This is a fancy term for "Secret Tech."
+
+Example: Imagine an employee gets frustrated with the company's slow file-sharing tool, so they secretly create their own AWS account or folder to move files faster.
+
+The Risk: Because the IT department doesn't know about it, they can't protect it. It’s "In the shadows."
+
+Your Script: Your script finds these "hidden" or "forgotten" folders that aren't following the company's security rules.
+
+Summary for your Brain:
+The Goal: Stop data from being "Public" by mistake.
+
+Boto3: The tool that lets Python talk to the Cloud.
+
+The Benefit: It’s Fast (seconds vs. hours) and Accurate (it doesn't get tired like a human).
+
+💡 How to explain this to HR in one sentence:
+"Companies have thousands of folders in the cloud; my script is an automatic alarm system that instantly finds any folder that was accidentally left 'unlocked' so hackers can't get in."
+
+Does the "Unlocked Folder" idea make sense now, or should I explain the "Boto3" part a bit more?
